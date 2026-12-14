@@ -1,7 +1,7 @@
 # Square One — Task 1: Chess Player Elo Rating Prediction
 
-- **Name:** Kapidhwaj Soni
-- **Roll Number:** 24B2214
+- **Name:** Abhigyan Soni
+- **Roll Number:** 260102004
 
 ## Repository Structure
 - `task1/solution.ipynb` — Complete EDA, data cleaning, feature engineering, 5-fold CV, and 3-model ensemble.
